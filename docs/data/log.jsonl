@@ -641,3 +641,10 @@
 {"at": "2026-12-15T16:42:58+00:00", "date": "2026-12-16", "event": "sent", "mode": "morning", "kind": "review", "id": "exp_0003", "text": "a long shot"}
 {"at": "2026-12-15T16:42:59+00:00", "date": "2026-12-16", "event": "sent", "mode": "morning", "kind": "review", "id": "exp_0007", "text": "bite the bullet"}
 {"at": "2026-12-15T16:42:59+00:00", "date": "2026-12-16", "event": "push", "mode": "morning", "new": 0, "review": 6}
+{"at": "2026-12-17T03:12:43+00:00", "date": "2026-12-17", "event": "sent", "mode": "morning", "kind": "review", "id": "exp_0001", "text": "cut corners"}
+{"at": "2026-12-17T03:12:44+00:00", "date": "2026-12-17", "event": "sent", "mode": "morning", "kind": "review", "id": "exp_0005", "text": "beat around the bush"}
+{"at": "2026-12-17T03:12:45+00:00", "date": "2026-12-17", "event": "sent", "mode": "morning", "kind": "review", "id": "exp_0006", "text": "on the fence"}
+{"at": "2026-12-17T03:12:45+00:00", "date": "2026-12-17", "event": "sent", "mode": "morning", "kind": "review", "id": "exp_0002", "text": "get the hang of"}
+{"at": "2026-12-17T03:12:46+00:00", "date": "2026-12-17", "event": "sent", "mode": "morning", "kind": "review", "id": "exp_0003", "text": "a long shot"}
+{"at": "2026-12-17T03:12:46+00:00", "date": "2026-12-17", "event": "sent", "mode": "morning", "kind": "review", "id": "exp_0007", "text": "bite the bullet"}
+{"at": "2026-12-17T03:12:46+00:00", "date": "2026-12-17", "event": "push", "mode": "morning", "new": 0, "review": 6}
