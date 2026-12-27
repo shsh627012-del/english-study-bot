@@ -719,3 +719,4 @@
 {"at": "2026-12-27T02:30:15+00:00", "date": "2026-12-27", "event": "sent", "mode": "morning", "kind": "review", "id": "exp_0003", "text": "a long shot"}
 {"at": "2026-12-27T02:30:15+00:00", "date": "2026-12-27", "event": "sent", "mode": "morning", "kind": "review", "id": "exp_0007", "text": "bite the bullet"}
 {"at": "2026-12-27T02:30:15+00:00", "date": "2026-12-27", "event": "push", "mode": "morning", "new": 0, "review": 6}
+{"at": "2026-12-27T17:14:40+00:00", "date": "2026-12-28", "event": "report", "days": 7}
